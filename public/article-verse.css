@@ -31,8 +31,7 @@ html[data-theme=light] .verse-article{--verse-bg:#f0e7f8;--verse-text:#17112f;--
 .verse-article .article-content>p{margin:0 0 23px;color:var(--verse-text);font-size:inherit;line-height:inherit}
 .verse-article .article-content>p:first-child::first-letter{font-weight:800}
 .verse-article .article-content h2{position:relative;margin:76px 0 24px;padding:17px 0 0;border-top:1px solid var(--verse-line);color:var(--verse-text);font:900 clamp(37px,5vw,56px)/1.02 'Barlow Condensed',sans-serif;letter-spacing:-.035em;text-transform:uppercase}
-.verse-article .article-content h2::before{content:attr(data-section) ' / FIELD NOTE';display:block;margin-bottom:14px;color:var(--verse-cyan);font:800 10px/1.4 'DM Sans',sans-serif;letter-spacing:.16em}
-.verse-article .article-content h3{margin:35px 0 14px;font:800 30px/1.15 'Barlow Condensed',sans-serif}
+.verse-article .article-content h2::before{content:none;display:none}.verse-article .article-content h3{margin:35px 0 14px;font:800 30px/1.15 'Barlow Condensed',sans-serif}
 .verse-article .article-content a{color:var(--verse-cyan);text-decoration:underline;text-decoration-color:var(--verse-purple);text-underline-offset:4px;text-decoration-thickness:1px;overflow-wrap:anywhere}
 .verse-article .article-content a:hover{color:var(--verse-pink);text-decoration-color:currentColor}
 .verse-article .article-content ul,.verse-article .article-content ol{margin:20px 0 30px;padding-left:26px;color:var(--verse-text)}
